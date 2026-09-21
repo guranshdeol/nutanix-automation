@@ -1,0 +1,5 @@
+# Nutanix multi-cluster command runner
+questionary>=2.0
+rich>=13.0
+requests>=2.31
+paramiko>=3.4

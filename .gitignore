@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+nutanix-cmd-*.txt
+nutanix-cmd-*.json
+.obsidian/
