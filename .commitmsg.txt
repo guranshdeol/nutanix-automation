@@ -1,0 +1,6 @@
+Nutanix multi-cluster command runner: guided wizard + prism v4 client + parallel ssh executor
+
+- Wizard (questionary+rich): PC auth (user/API key), cluster pick, same/per-cluster SSH creds, parallel command runs, PASS/FAIL table + txt/json export, retry loop
+- PrismSession: basic/api-key auth, paged listClusters, VIP backfill
+- Paramiko SSH executor with isolated per-target results
+- run.sh/run.ps1 + setup_venv launchers, GitHub-ready README with architecture + mermaid flow
